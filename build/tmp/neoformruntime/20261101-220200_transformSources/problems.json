@@ -1,0 +1,18 @@
+[
+  {
+    "problemId": {
+      "id": "missing-target",
+      "displayName": "Missing Target",
+      "group": {
+        "id": "access-transformer",
+        "displayName": "Access Transformers"
+      }
+    },
+    "severity": "ERROR",
+    "location": {
+      "file": "/home/mason/Downloads/weaponsofvalor-template-1.21.1/src/main/resources/META-INF/accesstransformer.cfg",
+      "line": 85
+    },
+    "contextualLabel": "The target net.minecraft.server.packs.repository.FolderRepositorySource METHOD createDiscoveredFilePackInfo(Ljava/nio/file/Path;)V does not exist."
+  }
+]

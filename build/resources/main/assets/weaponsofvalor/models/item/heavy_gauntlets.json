@@ -1,0 +1,8 @@
+{
+  "parent": "epicfight:item/glove",
+  "textures": {
+    "0": "weaponsofvalor:item/gauntlets/heavy_gauntlets",
+    "particle": "weaponsofvalor:item/gauntlets/heavy_gauntlets",
+    "layer0": "weaponsofvalor:item/gauntlets/heavy_gauntlets"
+  }
+}

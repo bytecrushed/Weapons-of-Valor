@@ -1,0 +1,6 @@
+{
+  "parent": "weaponsofvalor:item/handheld_16x",
+  "textures": {
+    "layer0": "weaponsofvalor:item/thrusting_sword/quillon"
+  }
+}

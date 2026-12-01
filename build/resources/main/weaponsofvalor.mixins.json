@@ -1,0 +1,43 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.bycrushed.weaponsofvalor.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "refmap": "weaponsofvalor.refmap.json",
+  "mixins": [
+    "SlotMixin",
+    "ContainerMenuMixin",
+    "PlayerPatchMixin",
+    "SkillContainerMixin",
+    "LivingEntityPatchMixin",
+    "LivingEntityMixin",
+    "ActionAnimationMixin",
+    "StaticAnimationMixin",
+    "PhantomAscentSkillMixin",
+    "CreativeModeTabMixin",
+    "EpicFightCapabilitiesMixin",
+    "CommonItemCapabilityProviderMixin"
+  ],
+  "client": [
+    "client.BattleModeGuiMixin",
+    "client.CameraMixin",
+    "client.ClientInputMixin",
+    "client.ControlEngineMixin",
+    "client.EntityMixin",
+    "client.GameRendererMixin",
+    "client.KeyboardInputMixin",
+    "client.LocalPlayerMixin",
+    "client.LocalPlayerPatchMixin",
+    "client.MinecraftMixin",
+    "client.MouseHandlerMixin",
+    "client.NeoGameRendererMixin",
+    "client.RenderEngineMixin",
+    "client.TitleScreenMixin",
+    "client.PauseScreenMixin",
+    "client.GuiMixin",
+    "client.AbstractContainerScreenMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

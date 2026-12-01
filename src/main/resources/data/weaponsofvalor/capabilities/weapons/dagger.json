@@ -1,0 +1,8 @@
+{
+  "attributes": {
+    "common": {
+      "max_strikes": 10
+    }
+  },
+  "type": "epicfight:dagger"
+}

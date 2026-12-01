@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "weaponsofvalor:item/armor/undead_executioner_helmet"
+  }
+}

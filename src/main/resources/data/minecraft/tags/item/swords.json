@@ -1,0 +1,31 @@
+{
+  "replace": false,
+  "values": [
+    "weaponsofvalor:battleaxe",
+    "weaponsofvalor:glaive",
+    "weaponsofvalor:tomahawk",
+    "weaponsofvalor:dagger",
+    "weaponsofvalor:knife",
+    "weaponsofvalor:quillon",
+    "weaponsofvalor:greatsword",
+    "weaponsofvalor:claymore",
+    "weaponsofvalor:executioner_sword",
+    "weaponsofvalor:vanguard_sword",
+    "weaponsofvalor:katana",
+    "weaponsofvalor:ninjato",
+    "weaponsofvalor:odachi",
+    "weaponsofvalor:longsword",
+    "weaponsofvalor:machete",
+    "weaponsofvalor:scimitar",
+    "weaponsofvalor:lance",
+    "weaponsofvalor:quarterstaff",
+    "weaponsofvalor:staff",
+    "weaponsofvalor:cutlass",
+    "weaponsofvalor:gladius",
+    "weaponsofvalor:rapier",
+    "weaponsofvalor:saber",
+    "weaponsofvalor:sickle",
+    "weaponsofvalor:heavy_gauntlets",
+    "weaponsofvalor:duelist_gauntlets"
+  ]
+}

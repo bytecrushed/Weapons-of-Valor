@@ -1,0 +1,49 @@
+{
+  "loader": "neoforge:separate_transforms",
+  "gui_light": "front",
+  "base": {
+    "parent": "weaponsofvalor:item/handheld_32x",
+    "textures": {
+      "layer0": "weaponsofvalor:item/thrusting_sword/saber"
+    }
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "minecraft:item/handheld",
+      "textures": {
+        "layer0": "weaponsofvalor:item/thrusting_sword/saber_gui"
+      },
+      "display": {
+        "gui": {
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "translation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      }
+    },
+    "fixed": {
+      "parent": "minecraft:item/handheld",
+      "textures": {
+        "layer0": "weaponsofvalor:item/thrusting_sword/saber_gui"
+      }
+    },
+    "ground": {
+      "parent": "minecraft:item/handheld",
+      "textures": {
+        "layer0": "weaponsofvalor:item/thrusting_sword/saber_gui"
+      }
+    }
+  }
+}
